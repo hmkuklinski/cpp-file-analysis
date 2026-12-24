@@ -1,0 +1,5 @@
+This is a test file.
+I'm writing this to test.
+Test a random 9 in line.
+test Test test Test for upper and lower case separate
+test. test. test. to test stripping of punctuation.

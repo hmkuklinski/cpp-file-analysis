@@ -1,0 +1,16 @@
+File name: beemovie.txt
+Total Words: 14805
+Total Characters: 63290
+Total Lines: 6721
+
+Top 10 Words:
+barry: 608
+vanessa: 246
+adam: 152
+bee: 129
+this: 128
+that: 125
+out: 101
+what: 101
+pollen: 89
+ken: 88
